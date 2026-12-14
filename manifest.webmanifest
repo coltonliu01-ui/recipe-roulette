@@ -1,0 +1,16 @@
+{
+ "name": "Recipe Roulette",
+ "short_name": "Recipes",
+ "description": "Picks a recipe from around the world for you to cook.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fffaf4",
+ "theme_color": "#c73d22",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+  {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}
+ ]
+}
